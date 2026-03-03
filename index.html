@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gradient Gives Back | Grant Relief Program</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Open Sans', sans-serif;
+    background: #f4f6f8;
+}
+
+/* HEADER */
+header {
+    background: white;
+    padding: 15px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 4px solid #b11226;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo-icon {
+    width: 55px;
+    height: 55px;
+    background: linear-gradient(135deg,#b11226,#e63946);
+    border-radius: 50%;
+    position: relative;
+}
+
+.logo-icon:before {
+    content: "❤";
+    position: absolute;
+    color: white;
+    font-size: 24px;
+    top: 13px;
+    left: 17px;
+}
+
+.logo-text {
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+    color: #b11226;
+    font-weight: 600;
+}
+
+.logo-sub {
+    font-size: 12px;
+    color: #555;
+}
+
+nav a {
+    margin-left: 25px;
+    text-decoration: none;
+    color: #333;
+    font-weight: 600;
+}
+
+/* HERO */
+.hero {
+    background: url('https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9') center/cover no-repeat;
+    height: 380px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    position: relative;
+}
+
+.hero::after {
+    content: "";
+    position: absolute;
+    background: rgba(0,0,0,0.45);
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 700px;
+}
+
+.hero h1 {
+    font-size: 36px;
+    margin-bottom: 15px;
+    font-family: 'Playfair Display', serif;
+}
+
+/* SECTION */
+.section {
+    max-width: 850px;
+    margin: 50px auto;
+    background: white;
+    padding: 35px 40px;
+    border-radius: 8px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.06);
+}
+
+.section h2 {
+    color: #b11226;
+    font-family: 'Playfair Display', serif;
+    margin-bottom: 15px;
+}
+
+/* FORM */
+form {
+    margin-top: 25px;
+}
+
+.form-row {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+
+textarea {
+    resize: vertical;
+}
+
+.selector {
+    margin-bottom: 15px;
+}
+
+.selector button {
+    padding: 8px 18px;
+    border: none;
+    margin-right: 8px;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.active {
+    background: #b11226;
+    color: white;
+}
+
+.inactive {
+    background: #ddd;
+}
+
+.submit-btn {
+    background: #1e7e34;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+footer {
+    background: #b11226;
+    color: white;
+    padding: 35px;
+    text-align: center;
+}
+
+@media (max-width:768px){
+    header {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px 20px;
+    }
+    .form-row {
+        flex-direction: column;
+    }
+    .section {
+        margin: 30px 20px;
+        padding: 25px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">
+<div class="logo-icon"></div>
+<div>
+<div class="logo-text">Gradient Gives Back</div>
+<div class="logo-sub">Grant Relief Program</div>
+</div>
+</div>
+
+<nav>
+<a href="#">About</a>
+<a href="#">Apply</a>
+<a href="#">Support</a>
+<a href="#">Contact</a>
+</nav>
+</header>
+
+<div class="hero">
+<div class="hero-content">
+<h1>Providing Financial Relief When It’s Needed Most</h1>
+<p>Supporting individuals and families facing hardship with compassionate assistance and direct relief funding.</p>
+</div>
+</div>
+
+<div class="section">
+<h2>About Our Relief Program</h2>
+
+<p>
+Gradient Gives Back Grant Relief Program is dedicated to assisting individuals and families experiencing financial hardship due to unexpected life circumstances. 
+Our mission is to provide timely financial support and compassionate assistance to those navigating difficult moments.
+</p>
+
+<p>
+We believe relief should be accessible to anyone in need. Our program serves individuals regardless of age, employment status, disability status, or background. 
+Whether someone is employed or unemployed, young or elderly, living with a disability or without, we are committed to reviewing every application with fairness and care.
+</p>
+
+<p>
+Each request is evaluated confidentially based on demonstrated need and available funding resources.
+</p>
+
+<h2>Relief Application</h2>
+
+<form name="grant-application" method="POST" data-netlify="true" data-netlify-honeypot="bot-field">
+
+<input type="hidden" name="form-name" value="grant-application">
+<input type="hidden" name="redirect" value="/thank-you.html">
+
+<p hidden>
+<label>Don’t fill this out: <input name="bot-field"></label>
+</p>
+
+<div class="selector">
+<button type="button" class="active">Applying for Yourself</button>
+<button type="button" class="inactive">Applying for Someone Else</button>
+</div>
+
+<div class="form-row">
+<input type="text" name="first-name" placeholder="First Name *" required>
+<input type="text" name="last-name" placeholder="Last Name *" required>
+</div>
+
+<div class="form-row">
+<input type="email" name="email" placeholder="Email Address *" required>
+<input type="tel" name="phone" placeholder="Primary Phone *" required>
+</div>
+
+<div class="form-row">
+<input type="text" name="address" placeholder="Home Address *" required>
+</div>
+
+<div class="form-row">
+<textarea name="reason" rows="4" minlength="150" placeholder="Briefly explain your current situation and the type of assistance needed (minimum 150 characters)." required></textarea>
+</div>
+
+<button type="submit" class="submit-btn">Submit Application</button>
+
+</form>
+</div>
+
+<footer>
+<p><strong>Gradient Gives Back Grant Relief Program</strong></p>
+<p>Email: info@gradientgivesback.org</p>
+<p>© 2026 All Rights Reserved</p>
+</footer>
+
+<script>
+const buttons = document.querySelectorAll(".selector button");
+
+buttons.forEach(btn => {
+btn.addEventListener("click", () => {
+buttons.forEach(b => b.classList.remove("active"));
+buttons.forEach(b => b.classList.add("inactive"));
+btn.classList.remove("inactive");
+btn.classList.add("active");
+});
+});
+</script>
+
+</body>
+</html>
